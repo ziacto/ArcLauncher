@@ -1,0 +1,17 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+.DS_Store
+# Release signing: the keystore and its passwords never go into version control.
+keystore.properties
+*.jks
+*.keystore
+# Third-party downloads, model caches and binaries (not source code; >900 MB). Re-fetch as needed.
+vendor/
+# Kokoro voice model data (~166 MB); only the licence/notice stays in git.
+kokoro_pack/src/main/assets/kokoro/*
+!kokoro_pack/src/main/assets/kokoro/LICENSE-kokoro.txt
+# Generated Roborazzi screenshot baselines (~110 MB of PNGs).
+app/src/test/screenshots/

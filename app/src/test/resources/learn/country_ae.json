@@ -1,0 +1,57 @@
+{
+  "head" : {
+    "vars" : [ "c", "cLabel", "pop", "capitalLabel", "area", "currencyLabel", "languageLabel", "inception", "callingCode", "headLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "c" : {
+        "type" : "uri",
+        "value" : "http://www.wikidata.org/entity/Q878"
+      },
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "9890400"
+      },
+      "area" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "83600"
+      },
+      "inception" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#dateTime",
+        "type" : "literal",
+        "value" : "1971-01-01T00:00:00Z"
+      },
+      "callingCode" : {
+        "type" : "literal",
+        "value" : "+971"
+      },
+      "cLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United Arab Emirates"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abu Dhabi"
+      },
+      "currencyLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "United Arab Emirates dirham"
+      },
+      "languageLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Arabic"
+      },
+      "headLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Mohammed Bin Zayed Al Nahyan"
+      }
+    } ]
+  }
+}

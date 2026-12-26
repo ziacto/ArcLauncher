@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 11 and lower (cloud backup and device-to-device transfer share these rules): back up launcher
+  settings only. Files (the saved lock-screen wallpaper, the downloaded speech model) are not included.
+  Everything personal stays on this phone. Keep this list in sync with data_extraction_rules.xml.
+-->
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+    <!-- AI keys never leave the phone (and are bound to this phone's Keystore anyway). -->
+    <exclude domain="sharedpref" path="arc_ai_secure.xml" />
+    <!-- Andy's remembered facts and AI setup: "Stored only on this phone". -->
+    <exclude domain="sharedpref" path="arc_ai.xml" />
+    <!-- AI usage counts, cost estimates, free mode and budget: about this phone only. -->
+    <exclude domain="sharedpref" path="arc_usage.xml" />
+    <!-- Privacy dashboard counters and scam guard history (counts and hashes only): about this phone only. -->
+    <exclude domain="sharedpref" path="arc_privacy.xml" />
+    <exclude domain="sharedpref" path="arc_guard.xml" />
+    <!-- Agent settings (on/off, screenshot fallback, never-touch list). -->
+    <exclude domain="sharedpref" path="arc_agent.xml" />
+    <!-- Voice settings, including the cloud voice's server address. -->
+    <exclude domain="sharedpref" path="arc_voice.xml" />
+    <!-- Which privacy disclosures were agreed to: given on this phone, asked again on a new one. -->
+    <exclude domain="sharedpref" path="arc_consent.xml" />
+    <!-- Contacts on the arc: last number used per contact and the call-permission quiet period. -->
+    <exclude domain="sharedpref" path="arc_contacts.xml" />
+    <!-- App-launch history used for predictions. -->
+    <exclude domain="sharedpref" path="arc_predict.xml" />
+    <!-- To-dos, habits and focus timers. -->
+    <exclude domain="sharedpref" path="arc_wellbeing.xml" />
+    <!-- Focus mode: distracting apps and time spent in them. -->
+    <exclude domain="sharedpref" path="arc_focus.xml" />
+    <!-- Home-screen note and launch history live next to the layout settings; Settings > Export setup moves them on purpose. -->
+    <exclude domain="sharedpref" path="arc_prefs.xml" />
+</full-backup-content>

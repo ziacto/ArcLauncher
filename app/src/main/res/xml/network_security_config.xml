@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Why cleartext is still allowed app-wide (the trade-off):
+  The "Ollama / LM Studio on your PC" provider talks plain http:// to a computer on the user's own Wi-Fi, usually
+  by a private IP such as 192.168.1.10. This file can only list exact host names / IP literals (domain-config),
+  not address ranges, so "private IPs only" can't be expressed here. Turning base-config cleartext off would
+  break that feature for every LAN address except the few we could list (localhost, 127.0.0.1, 10.0.2.2).
+
+  So the real rule is enforced in code, before any connection is opened: LlmClient.requireSafeUrl (used by every
+  AI provider and by CloudVoice) allows http:// only for a loopback / site-local / link-local / *.local host and
+  never when an API key is sent; everything else must be https://. Redirects are never followed, so an https
+  request can't be bounced to http.
+
+  As defence in depth, the fixed public endpoints the app ships with are pinned to https below: even a bug in
+  that code check could not send their keys or the model download in cleartext.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">anthropic.com</domain>
+        <domain includeSubdomains="true">openai.com</domain>
+        <domain includeSubdomains="true">googleapis.com</domain>
+        <domain includeSubdomains="true">opencode.ai</domain>
+        <domain includeSubdomains="true">alphacephei.com</domain>
+    </domain-config>
+</network-security-config>

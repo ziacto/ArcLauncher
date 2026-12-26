@@ -1,0 +1,338 @@
+{
+ "tfa": {
+  "type": "standard",
+  "title": "Nativity_(Christus)",
+  "displaytitle": "<i>Nativity</i> (Christus)",
+  "wikibase_item": "Q9018766",
+  "pageid": 41442025,
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Petrus_Christus_Nativit%C3%A9_Haute_r%C3%A9solution.jpg/960px-Petrus_Christus_Nativit%C3%A9_Haute_r%C3%A9solution.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+   "width": 960,
+   "height": 1289
+  },
+  "lang": "en",
+  "dir": "ltr",
+  "description": "Oil on wood panel painting by Petrus Christus",
+  "content_urls": {
+   "desktop": {
+    "page": "https://en.wikipedia.org/wiki/Nativity_(Christus)"
+   },
+   "mobile": {
+    "page": "https://en.wikipedia.org/wiki/Nativity_(Christus)"
+   }
+  },
+  "extract": "The Nativity is a devotional mid-1450s oil-on-wood panel painting by the Early Netherlandish painter Petrus Christus. It shows a nativity scene with grisaille archways and trompe-l'œil sculptured reliefs. Christus was influenced by the first generation of Netherlandish artists, especially Jan van Eyck and Rogier van der Weyden, and the panel is characteristic of the simplicity and naturalism of ar",
+  "normalizedtitle": "Nativity (Christus)",
+  "titles": {
+   "normalized": "Nativity (Christus)"
+  }
+ },
+ "mostread": {
+  "date": "2026-12-23Z",
+  "articles": [
+   {
+    "type": "standard",
+    "title": "Clint_Eastwood",
+    "displaytitle": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
+    "wikibase_item": "Q43203",
+    "pageid": 43373,
+    "thumbnail": {
+     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "width": 330,
+     "height": 495
+    },
+    "lang": "en",
+    "dir": "ltr",
+    "description": "American actor and filmmaker (1930–2026)",
+    "content_urls": {
+     "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+     },
+     "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+     }
+    },
+    "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the Ugly (1966); and as ",
+    "normalizedtitle": "Clint Eastwood",
+    "titles": {
+     "normalized": "Clint Eastwood"
+    },
+    "views": 4144898,
+    "rank": 1
+   },
+   {
+    "type": "standard",
+    "title": "Clint_Eastwood_filmography",
+    "displaytitle": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood filmography</span></span>",
+    "wikibase_item": "Q2543252",
+    "pageid": 2469348,
+    "thumbnail": {
+     "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Clint_Eastwood_1976_%28cropped%29.jpg/330px-Clint_Eastwood_1976_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+     "width": 330,
+     "height": 440
+    },
+    "lang": "en",
+    "dir": "ltr",
+    "description": "",
+    "content_urls": {
+     "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
+     },
+     "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Clint_Eastwood_filmography"
+     }
+    },
+    "extract": "Clint Eastwood (1930–2026) was an American actor, director, producer, singer, composer, and lyricist. He appeared in over 60 films over a 72-year career that began with small, uncredited film roles and television appearances, including the eight-season series Rawhide (1959–1965). His breakout film role was as the Man with No Name in the Sergio Leone–directed Dollars Trilogy: A Fistful of Dollars (",
+    "normalizedtitle": "Clint Eastwood filmography",
+    "titles": {
+     "normalized": "Clint Eastwood filmography"
+    },
+    "views": 643320,
+    "rank": 3
+   },
+   {
+    "type": "standard",
+    "title": "Avengers:_Doomsday",
+    "displaytitle": "<i>Avengers: Doomsday</i>",
+    "wikibase_item": "Q113244839",
+    "pageid": 66131620,
+    "thumbnail": {
+     "source": "https://upload.wikimedia.org/wikipedia/en/e/ee/Avengers_Doomsday_poster.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+     "width": 250,
+     "height": 371
+    },
+    "lang": "en",
+    "dir": "ltr",
+    "description": "2026 Marvel Studios film",
+    "content_urls": {
+     "desktop": {
+      "page": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     },
+     "mobile": {
+      "page": "https://en.wikipedia.org/wiki/Avengers%3A_Doomsday"
+     }
+    },
+    "extract": "Avengers: Doomsday is a 2026 American superhero film based on Marvel Comics featuring the superhero team the Avengers. Produced by Marvel Studios and AGBO, and distributed by Walt Disney Studios Motion Pictures, it is the sequel to Avengers: Endgame (2019) and the 39th film in the Marvel Cinematic Universe (MCU). Directed by Anthony and Joe Russo, and written by Stephen McFeely and Michael Waldron",
+    "normalizedtitle": "Avengers: Doomsday",
+    "titles": {
+     "normalized": "Avengers: Doomsday"
+    },
+    "views": 597796,
+    "rank": 5
+   }
+  ]
+ },
+ "image": {
+  "title": "File:Phipps Conservatory winter 2015 Broderie Room.jpg",
+  "thumbnail": {
+   "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg/960px-Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "width": 640,
+   "height": 427
+  },
+  "image": {
+   "source": "https://upload.wikimedia.org/wikipedia/commons/2/20/Phipps_Conservatory_winter_2015_Broderie_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "width": 7360,
+   "height": 4912
+  },
+  "file_page": "https://commons.wikimedia.org/wiki/File:Phipps_Conservatory_winter_2015_Broderie_Room.jpg",
+  "artist": {
+   "html": "<a href=\"//commons.wikimedia.org/wiki/User:Dllu\" title=\"User:Dllu\">Dllu</a>",
+   "text": "Dllu"
+  },
+  "credit": {
+   "html": "<span class=\"int-own-work\" lang=\"en\">Own work</span>",
+   "text": "Own work"
+  },
+  "license": {
+   "type": "CC BY-SA 4.0",
+   "code": "cc-by-sa-4.0",
+   "url": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "description": {
+   "html": "The Broderie Room at the <a rel=\"mw:WikiLink/Interwiki\" href=\"https://en.wikipedia.org/wiki/Phipps%20Conservatory%20and%20Botanical%20Gardens\" title=\"w:Phipps Conservatory and Botanical Gardens\" class=\"extiw\">Phipps Conservatory and Botanical Gardens</a> during the winter flower show of 2015",
+   "text": "The Broderie Room at the Phipps Conservatory and Botanical Gardens during the winter flower show of 2015",
+   "lang": "en"
+  }
+ },
+ "news": [
+  {
+   "story": "<!--Dec 22-->American actor and filmmaker <b id=\"mwBg\"><a rel=\"mw:WikiLink\" href=\"./Clint_Eastwood\" title=\"Clint Eastwood\" id=\"mwBw\">Clint Eastwood</a></b> <i id=\"mwCA\"></i> dies at the <span class=\"nowrap\" about=\"#mwt3\" typeof=\"mw:Transclusion\" id=\"mwCQ\" data-mw=\"{&quot;parts&quot;:[{&quot;template&quot;:{&quot;target&quot;:{&quot;wt&quot;:&quot;nowrap&quot;,&quot;href&quot;:&quot;./Template:Nowrap&quot;},&quot;params&quot;:{&quot;1&quot;:{&quot;wt&quot;:&quot;age of 96&quot;}},&quot;i&quot;:0}}]}\">age of 96</span>.",
+   "links": [
+    {
+     "type": "standard",
+     "title": "Clint_Eastwood",
+     "displaytitle": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Clint Eastwood</span></span>",
+     "wikibase_item": "Q43203",
+     "pageid": 43373,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg/330px-Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 495
+     },
+     "lang": "en",
+     "dir": "ltr",
+     "description": "American actor and filmmaker (1930–2026)",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+      },
+      "mobile": {
+       "page": "https://en.wikipedia.org/wiki/Clint_Eastwood"
+      }
+     },
+     "extract": "Clinton Eastwood Jr. was an American actor and filmmaker. After achieving success in the Western television series Rawhide (1959–1965), Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s: A Fistful of Dollars (1964), For a Few Dollars More (1965), and The Good, the Bad and the Ugly (1966); and as ",
+     "normalizedtitle": "Clint Eastwood",
+     "titles": {
+      "normalized": "Clint Eastwood"
+     }
+    }
+   ]
+  },
+  {
+   "story": "<!--Dec 17--><b id=\"mwCw\"><a rel=\"mw:WikiLink\" href=\"./2026_Kulti_coal_mine_disaster\" title=\"2026 Kulti coal mine disaster\" id=\"mwDA\">A coal mine explosion</a></b> in <a rel=\"mw:WikiLink\" href=\"./West_Bengal\" title=\"West Bengal\" id=\"mwDQ\">West Bengal</a>, India, leaves at least 50 people dead.",
+   "links": [
+    {
+     "type": "standard",
+     "title": "2026_Kulti_coal_mine_disaster",
+     "displaytitle": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">2026 Kulti coal mine disaster</span></span>",
+     "wikibase_item": "Q142645458",
+     "pageid": 85047101,
+     "lang": "en",
+     "dir": "ltr",
+     "description": "Explosion in West Bengal, India",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+      },
+      "mobile": {
+       "page": "https://en.wikipedia.org/wiki/2026_Kulti_coal_mine_disaster"
+      }
+     },
+     "extract": "At around 19:30 IST on 13 December 2026, an explosion occurred at the Chinakuri Number 3 Colliery in Kulti, near Asansol in West Bengal, India. The mine was owned by Eastern Coalfields Limited (ECL), a subsidiary of state-owned Coal India Ltd., and operated by a private company, Innovative Mining Projects Private Limited (IMPPL). The explosion killed at least 50 workers and left at least 21 others",
+     "normalizedtitle": "2026 Kulti coal mine disaster",
+     "titles": {
+      "normalized": "2026 Kulti coal mine disaster"
+     }
+    }
+   ]
+  }
+ ],
+ "onthisday": [
+  {
+   "text": "Burmese military forces killed at least 40 civilians during the Mo So massacre in Kayah State, Myanmar.",
+   "year": 2021,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Tatmadaw",
+     "displaytitle": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tatmadaw</span></span>",
+     "wikibase_item": "Q728190",
+     "pageid": 20394,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Full_Emblem_of_the_Myanmar_Armed_Forces.svg/330px-Full_Emblem_of_the_Myanmar_Armed_Forces.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 378
+     },
+     "lang": "en",
+     "dir": "ltr",
+     "description": "Combined military forces of Myanmar",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Tatmadaw"
+      },
+      "mobile": {
+       "page": "https://en.wikipedia.org/wiki/Tatmadaw"
+      }
+     },
+     "extract": "Tatmadaw, officially the Defence Services, is the combined military of Myanmar, comprising the three main branches of Army, Navy and Air Force. The 2008 Constitution requires all the armed forces of Myanmar to be under the command of the Defence Services. Auxiliary services include the Myanmar Police Force, the Border Guard Forces, the Myanmar Coast Guard, and the People's Militia Units. From 1960",
+     "normalizedtitle": "Tatmadaw",
+     "titles": {
+      "normalized": "Tatmadaw"
+     }
+    }
+   ]
+  },
+  {
+   "text": "The Lord's Resistance Army, a Ugandan rebel group, began attacks on several villages in the north of the Democratic Republic of the Congo, killing hundreds and committing numerous atrocities.",
+   "year": 2008,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Lord's_Resistance_Army",
+     "displaytitle": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Lord&#039;s Resistance Army</span></span>",
+     "wikibase_item": "Q108462",
+     "pageid": 17873743,
+     "thumbnail": {
+      "source": "https://upload.wikimedia.org/wikipedia/en/5/52/Lord%27s_Resistance_Army_logo_%28Vincent_Otti%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "width": 238,
+      "height": 419
+     },
+     "lang": "en",
+     "dir": "ltr",
+     "description": "Christian extremist organization in Africa",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Lord's_Resistance_Army"
+      },
+      "mobile": {
+       "page": "https://en.wikipedia.org/wiki/Lord's_Resistance_Army"
+      }
+     },
+     "extract": "The Lord's Resistance Army (LRA) is a Christian extremist and Acholi nationalist organization operating in Central and East Africa. Its origins were in the Ugandan insurgency (1986–1994) against Yoweri Museveni, during which Joseph Kony founded the LRA in 1987. The group relied heavily on the abduction of pre-teens to fill its ranks, utilizing child soldiers as both frontline combatants and forced",
+     "normalizedtitle": "Lord's Resistance Army",
+     "titles": {
+      "normalized": "Lord's Resistance Army"
+     }
+    }
+   ]
+  },
+  {
+   "text": "Jihadists linked to al-Qaeda hijacked Indian Airlines Flight 814 to force the release of Islamist figures held in prison in India.",
+   "year": 1999,
+   "pages": [
+    {
+     "type": "standard",
+     "title": "Jihadism",
+     "displaytitle": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Jihadism</span></span>",
+     "wikibase_item": "Q3757343",
+     "pageid": 7826589,
+     "thumbnail": {
+      "source": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Shahada_green.svg/330px-Shahada_green.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "width": 330,
+      "height": 123
+     },
+     "lang": "en",
+     "dir": "ltr",
+     "description": "Islamist movements for jihad",
+     "content_urls": {
+      "desktop": {
+       "page": "https://en.wikipedia.org/wiki/Jihadism"
+      },
+      "mobile": {
+       "page": "https://en.wikipedia.org/wiki/Jihadism"
+      }
+     },
+     "extract": "Jihadism is the ideology of modern, armed militant Islamic movements that seek to establish states based on Islamic principles. In a narrower sense, it refers to the idea that armed confrontation is an efficient and theologically legitimate method of sociopolitical change towards an Islamic system of governance. The term \"jihadism\" has been applied to various Islamic extremist and/or Islamist indi",
+     "normalizedtitle": "Jihadism",
+     "titles": {
+      "normalized": "Jihadism"
+     }
+    }
+   ]
+  }
+ ],
+ "dyk": [
+  {
+   "html": "... that the <b id=\"mwDg\"><a rel=\"mw:WikiLink\" href=\"https://en.wikipedia.org/wiki/Lotus_Temple\" title=\"Lotus Temple\" id=\"mwDw\">Lotus Temple</a></b> <i id=\"mwEA\"></i>, whose concrete petals drew comparisons to the <a rel=\"mw:WikiLink\" href=\"https://en.wikipedia.org/wiki/Sydney_Opera_House\" title=\"Sydney Opera House\" id=\"mwEQ\">Sydney Opera House</a>, was built largely by hand by more than 700 labourers?",
+   "text": "... that the Lotus Temple, whose concrete petals drew comparisons to the Sydney Opera House, was built largely by hand by more than 700 labourers?"
+  },
+  {
+   "html": "... that <b id=\"mwEw\"><a rel=\"mw:WikiLink\" href=\"https://en.wikipedia.org/wiki/Ben_Ewen-Campen\" title=\"Ben Ewen-Campen\" id=\"mwFA\">a Harvard biologist</a></b> helped a Massachusetts city council pass a <a rel=\"mw:WikiLink\" href=\"https://en.wikipedia.org/wiki/Boycotts_of_Israel\" title=\"Boycotts of Israel\" id=\"mwFQ\">boycott-and-divest policy concerning Israel and Palestine</a>?",
+   "text": "... that a Harvard biologist helped a Massachusetts city council pass a boycott-and-divest policy concerning Israel and Palestine?"
+  },
+  {
+   "html": "... that \"<b id=\"mwFw\"><a rel=\"mw:WikiLink\" href=\"https://en.wikipedia.org/wiki/Amarilli,_mia_bella\" title=\"Amarilli, mia bella\" id=\"mwGA\">Amarilli, mia bella</a></b>\" is one of <a rel=\"mw:WikiLink\" href=\"https://en.wikipedia.org/wiki/Giulio_Caccini\" title=\"Giulio Caccini\" id=\"mwGQ\">Giulio Caccini</a>'s best-known compositions?",
+   "text": "... that \"Amarilli, mia bella\" is one of Giulio Caccini's best-known compositions?"
+  }
+ ]
+}

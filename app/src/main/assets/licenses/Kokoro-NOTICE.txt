@@ -1,0 +1,11 @@
+Natural offline voice: Kokoro text-to-speech, run by sherpa-onnx
+  Model: Kokoro-82M, kokoro-int8-multi-lang-v1_0, English voices only (hexgrad, https://huggingface.co/hexgrad/Kokoro-82M) - Apache License 2.0
+  Packaged by k2-fsa: https://github.com/k2-fsa/sherpa-onnx/releases/tag/tts-models
+  Bundled in the APK under assets/kokoro/ (model.int8.onnx, voices.bin, tokens.txt, lexicon-us-en.txt, lexicon-gb-en.txt).
+
+  Library: sherpa-onnx 2.0.3, static-link-onnxruntime AAR (k2-fsa, https://github.com/k2-fsa/sherpa-onnx) - Apache License 2.0
+  It includes ONNX Runtime (Microsoft, https://github.com/microsoft/onnxruntime) - MIT License.
+
+  Pronunciation: espeak-ng and its data (assets/kokoro/espeak-ng-data), used through sherpa-onnx's phonemizer
+  - GNU General Public License v3.0 or later. Source: https://github.com/espeak-ng/espeak-ng
+  Full GPL-3.0 text: GPL-3.0.txt. Full Apache-2.0 text: Apache-2.0.txt.

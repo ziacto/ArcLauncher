@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Android 12+. Cloud backup keeps only non-personal launcher settings. Device transfer (a cable or Wi-Fi copy
+  straight to the user's own new phone, never via a server) also carries the home-screen layout, note and launch
+  history, so a new phone looks like the old one. Andy's memory, AI/agent/voice settings and keys never leave
+  this phone either way. Files (the wallpaper copy, the speech model) stay local. Keep in sync with backup_rules.xml.
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="sharedpref" path="." />
+        <exclude domain="sharedpref" path="arc_ai_secure.xml" />
+        <exclude domain="sharedpref" path="arc_ai.xml" />
+        <exclude domain="sharedpref" path="arc_usage.xml" />
+        <exclude domain="sharedpref" path="arc_privacy.xml" />
+        <exclude domain="sharedpref" path="arc_guard.xml" />
+        <exclude domain="sharedpref" path="arc_agent.xml" />
+        <exclude domain="sharedpref" path="arc_voice.xml" />
+        <exclude domain="sharedpref" path="arc_consent.xml" />
+        <!-- Contacts on the arc: last number used per contact and the call-permission quiet period. -->
+        <exclude domain="sharedpref" path="arc_contacts.xml" />
+        <exclude domain="sharedpref" path="arc_predict.xml" />
+        <exclude domain="sharedpref" path="arc_wellbeing.xml" />
+        <exclude domain="sharedpref" path="arc_focus.xml" />
+        <exclude domain="sharedpref" path="arc_prefs.xml" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="sharedpref" path="." />
+        <exclude domain="sharedpref" path="arc_ai_secure.xml" />
+        <exclude domain="sharedpref" path="arc_ai.xml" />
+        <exclude domain="sharedpref" path="arc_usage.xml" />
+        <exclude domain="sharedpref" path="arc_privacy.xml" />
+        <exclude domain="sharedpref" path="arc_guard.xml" />
+        <exclude domain="sharedpref" path="arc_agent.xml" />
+        <exclude domain="sharedpref" path="arc_voice.xml" />
+        <exclude domain="sharedpref" path="arc_consent.xml" />
+        <!-- Contacts on the arc: last number used per contact and the call-permission quiet period. -->
+        <exclude domain="sharedpref" path="arc_contacts.xml" />
+    </device-transfer>
+</data-extraction-rules>

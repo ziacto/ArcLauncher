@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Locks the screen on a home-screen double-tap. When the user turns on Andy's screen help, the same service reads
+  the active window for a request they made: guide mode (Andy points, the user taps), "What is this?" and the voice
+  mouse. canPerformGestures is for the voice mouse only: each "click" is one spoken user command, like Voice Access.
+  In the Play build (BuildFlags.AUTONOMOUS_AGENT = false) the AI never taps, types or scrolls for the user
+  (data/agent/Autonomy.kt). Events are ignored outside such a session. Not an accessibility tool (no isAccessibilityTool).
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged|typeViewClicked|typeViewLongClicked|typeViewTextChanged|typeViewScrolled"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagReportViewIds|flagRetrieveInteractiveWindows|flagRequestFilterKeyEvents|flagIncludeNotImportantViews"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:canRequestFilterKeyEvents="true"
+    android:canTakeScreenshot="true"
+    android:description="@string/lock_service_description"
+    android:notificationTimeout="100" />

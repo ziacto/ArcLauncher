@@ -1,0 +1,7 @@
+Hands-free wake word: Vosk speech recognition toolkit
+  Library: com.alphacephei:vosk-android 0.3.75 (bundled, native libvosk.so) - Apache License 2.0
+  https://github.com/alphacep/vosk-api  (JNA, its dependency, is dual LGPL-2.1 / Apache-2.0; used under Apache-2.0)
+  Model: vosk-model-small-en-us-0.15 (~41 MB) - Apache License 2.0
+  NOT bundled in the APK. Downloaded once, only when the user taps "Download model" in AI & MUSE > VOICE,
+  from https://alphacephei.com/vosk/models/vosk-model-small-en-us-0.15.zip, and stored in the app's private files.
+  Full licence text: https://www.apache.org/licenses/LICENSE-2.0

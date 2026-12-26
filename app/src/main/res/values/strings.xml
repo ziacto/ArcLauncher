@@ -1,0 +1,4 @@
+<resources>
+    <string name="lock_service_label">AI Andy (double-tap lock &amp; screen help)</string>
+    <string name="lock_service_description">AI Andy uses this service to lock the screen when you double-tap the home screen. If you also turn on Andy\'s screen help, it reads the screen in front only when you ask: to explain it (\"What is this?\"), or to guide you through a task by pointing at the next button and saying what to do. You do the tapping; Andy never taps, types or scrolls for you. The optional voice mouse moves a pointer and clicks only when you say \"click\". It never reads password fields or banking and payment apps. When you ask, the text and buttons on that screen (and a screenshot, if you turned that on) go to the AI provider you chose, to answer you.</string>
+</resources>

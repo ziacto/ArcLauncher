@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!--
+      Every permission below is used; each is asked for (or takes effect) only when the user turns on the feature.
+      Normal / install-time permissions:
+    -->
+    <!-- Swipe-down gesture on the home screen opens the notification shade (data/Actions.kt). -->
+    <uses-permission android:name="android.permission.EXPAND_STATUS_BAR" />
+    <!-- Haptic ticks on the A-Z rail and dial, and the voice service's wake cue (ui/fx/Haptics.kt). -->
+    <uses-permission android:name="android.permission.VIBRATE" />
+    <!-- Offline checks before downloads and AI calls (Learn prefetch, system voice, the HUD's network chip). -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- AI (bring your own): requests go only to the provider the user configures; also Learn, weather, Nearby. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Hands-free "Hey Andy": a microphone foreground service while the user has a wake-word mode on. -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MICROPHONE" />
+    <!--
+      After a reboot or update: posts the "tap to start hands-free Andy" notification (the microphone is never
+      started from the background; see BootReceiver and BuildFlags.VOICE_START_VIA_ACCESSIBILITY).
+    -->
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Alarms and timers set directly when the user asks Andy (EXTRA_SKIP_UI); the clock app requires it of callers. -->
+    <uses-permission android:name="com.android.alarm.permission.SET_ALARM" />
+    <!-- Uninstall from an app's long-press menu: opens the system uninstall dialog, the user confirms. -->
+    <uses-permission android:name="android.permission.REQUEST_DELETE_PACKAGES" />
+    <!-- Palettes and the lock-screen wallpaper the user picks (ui/theme/Palettes.kt, data/LockWallpaper.kt). -->
+    <uses-permission android:name="android.permission.SET_WALLPAPER" />
+
+    <!-- Runtime (dangerous) permissions, each requested in context with an explanation, and optional: -->
+    <!-- Step counter on the Retro layout and the wellbeing card (asked when the user taps the steps widget). -->
+    <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION" />
+    <!-- Andy hold-to-talk and the wake word; asked at first use with an explanation. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Hands-free notification, scam-guard warnings, reminders (Android 13+). -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Agenda widgets and "what's next?" (asked when the user adds the calendar widget or asks Andy). -->
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <!-- Andy adds events and reminders straight into the calendar (calendar insert, no taps in the calendar app). -->
+    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+    <!--
+      One-shot location, only when the user taps. Nearby help, local news, weather and prayer times ask for approximate
+      (COARSE) only; precise (FINE) is asked separately, in context, only for the emergency "share my location" SMS draft.
+      Coordinates are rounded before they go to those services. No background location.
+    -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <!--
+      Contacts on the arc (the dial's phone wedge): names, starred flag, thumbnails and numbers are read on this phone
+      only, to show contacts and call them with one tap. Never sent to the AI or anywhere else. Asked the first time
+      the user taps the phone wedge, after a one-line explainer (ConsentKind.CONTACTS).
+    -->
+    <uses-permission android:name="android.permission.READ_CONTACTS" />
+    <!--
+      Opt-in direct calling ("Call directly from the arc" in AI & Andy, off by default) for a contact tap and the
+      on-device "call <name>" voice command (ACTION_CALL). Asked only when the user turns that switch on, after a
+      one-line explainer (ConsentKind.CALL_PHONE). By default a tap opens the dialer with the number filled in
+      (ACTION_DIAL, no permission). Never used by the AI or the agent.
+    -->
+    <uses-permission android:name="android.permission.CALL_PHONE" />
+    <!-- CALL_PHONE implies telephony; tablets without it still get the launcher (calls fall back to the dialer). -->
+    <uses-feature android:name="android.hardware.telephony" android:required="false" />
+
+    <queries>
+        <!-- Android widget providers and the calendar provider must be visible for the widgets panel. -->
+        <intent>
+            <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+        </intent>
+        <provider android:authorities="com.android.calendar" />
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.HOME" />
+        </intent>
+        <!-- Speech recognition and text-to-speech engines for the Muse. -->
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.TTS_SERVICE" />
+        </intent>
+        <!-- Contact long-press menu: offer "WhatsApp" only when WhatsApp (or WhatsApp Business) is installed. -->
+        <package android:name="com.whatsapp" />
+        <package android:name="com.whatsapp.w4b" />
+    </queries>
+
+    <application
+        android:name=".ArcApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:fullBackupContent="@xml/backup_rules"
+        android:enableOnBackInvokedCallback="true"
+        tools:targetApi="33"
+        android:icon="@mipmap/ic_launcher"
+        android:label="AI Andy"
+        android:resizeableActivity="true"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Arc">
+        <activity
+            android:name=".MainActivity"
+            android:clearTaskOnLaunch="true"
+            android:configChanges="keyboard|keyboardHidden|navigation|orientation|screenSize|smallestScreenSize|screenLayout|uiMode|density|fontScale|locale|layoutDirection"
+            android:excludeFromRecents="true"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:resumeWhilePausing="true"
+            android:stateNotNeeded="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.HOME" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- "What am I looking at?": photo from the system camera (no CAMERA permission), explained by Andy. -->
+        <activity
+            android:name=".ui.camera.CameraExplainActivity"
+            android:exported="false"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout"
+            android:theme="@style/Theme.Arc" />
+
+        <!--
+          adb test hook (a sentence as if spoken). Only adb/system hold DUMP; a release build also ignores it until the
+          owner turns on "Allow adb test commands" in Voice settings, and it does nothing while the phone is locked.
+        -->
+        <receiver
+            android:name=".data.voice.VoiceTestReceiver"
+            android:exported="true"
+            android:permission="android.permission.DUMP">
+            <intent-filter>
+                <action android:name="dev.arc.launcher.SAY" />
+            </intent-filter>
+        </receiver>
+
+        <receiver
+            android:name=".data.voice.BootReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Scam guard notification buttons (Dismiss / Mark safe). Not exported: only ARC's own PendingIntents. -->
+        <receiver
+            android:name=".data.guard.ScamActionReceiver"
+            android:exported="false" />
+
+        <service
+            android:name=".data.ArcNotificationService"
+            android:exported="true"
+            android:label="AI Andy notification badges"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+        <service
+            android:name=".LockService"
+            android:exported="true"
+            android:label="@string/lock_service_label"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/lock_service" />
+        </service>
+        <!-- Shares the QR image of a custom theme. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+        <!--
+          FGS type microphone (Play declaration: "voice commands for a virtual assistant without saving"): listens
+          for the wake phrase with an on-device model only while the user has hands-free on; a persistent
+          notification shows it and stops it. Started from the foreground (ARC open, settings, or a notification tap).
+        -->
+        <service
+            android:name=".data.voice.VoiceService"
+            android:exported="false"
+            android:foregroundServiceType="microphone" />
+    </application>
+</manifest>

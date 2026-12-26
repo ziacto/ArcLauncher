@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:dc="http://purl.org/dc/terms/"
+      xmlns:opds="https://specs.opds.io/opds-1.2"
+      xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/">
+  <id>d6426f89-ed5c-2400-e3ec-5a8149586b82</id>
+
+  <link rel="self"
+        href="/catalog/v2/entries?lang=ara&amp;category=wikipedia&amp;count=60"
+        type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start"
+        href="/catalog/v2/root.xml"
+        type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <link rel="up"
+        href="/catalog/v2/root.xml"
+        type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+
+  <title>Filtered Entries (lang=ara&amp;category=wikipedia&amp;count=60)</title>
+  <updated>2026-12-24T12:28:06Z</updated>
+  <totalResults>33</totalResults>
+  <startIndex>0</startIndex>
+  <itemsPerPage>33</itemsPerPage>
+  <entry>
+    <id>urn:uuid:031a7c52-8faa-4301-19cc-252470db4a0c</id>
+    <title>ويكيبيديا</title>
+    <updated>2026-05-16T00:00:00Z</updated>
+    <summary>نسخة غير متصلة بالإنترنت من ويكيبيديا باللغة العربية</summary>
+    <language>ara</language>
+    <name>wikipedia_ar_all</name>
+    <flavour>maxi</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:yes;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>2417392</articleCount>
+    <mediaCount>1392358</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/031a7c52-8faa-4301-19cc-252470db4a0c/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ar_all_maxi_2026-05" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-05-16T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ar_all_maxi_2026-05.zim" length="19095710684" />
+  </entry>
+  <entry>
+    <id>urn:uuid:d3564e6c-24f1-f883-95a1-e97ddfd4c2e4</id>
+    <title>ويكيبيديا</title>
+    <updated>2026-11-18T00:00:00Z</updated>
+    <summary>نسخة غير متصلة بالإنترنت من ويكيبيديا باللغة العربية</summary>
+    <language>ara</language>
+    <name>wikipedia_ar_all</name>
+    <flavour>mini</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:no;_videos:no;_details:no;_ftindex:yes</tags>
+    <articleCount>3518910</articleCount>
+    <mediaCount>265</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/d3564e6c-24f1-f883-95a1-e97ddfd4c2e4/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ar_all_mini_2026-11" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-11-18T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ar_all_mini_2026-11.zim" length="5501334620" />
+  </entry>
+  <entry>
+    <id>urn:uuid:14c6a447-2b2c-ce6f-426a-0623a7f17c9c</id>
+    <title>ويكيبيديا</title>
+    <updated>2026-08-20T00:00:00Z</updated>
+    <summary>نسخة غير متصلة بالإنترنت من ويكيبيديا باللغة العربية</summary>
+    <language>ara</language>
+    <name>wikipedia_ar_all</name>
+    <flavour>nopic</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:no;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>2443369</articleCount>
+    <mediaCount>45577</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/14c6a447-2b2c-ce6f-426a-0623a7f17c9c/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ar_all_nopic_2026-08" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-08-20T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ar_all_nopic_2026-08.zim" length="9035386038" />
+  </entry>
+  <entry>
+    <id>urn:uuid:1c938503-b9e5-d64b-ff14-77bf5d24cbc1</id>
+    <title>الكيمياء ويكيبيديا</title>
+    <updated>2026-10-16T00:00:00Z</updated>
+    <summary>مجموعة مختارة من مقالات ويكيبيديا في الكيمياء</summary>
+    <language>ara</language>
+    <name>wikipedia_ar_chemistry</name>
+    <flavour>maxi</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:yes;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>10246</articleCount>
+    <mediaCount>9178</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/1c938503-b9e5-d64b-ff14-77bf5d24cbc1/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ar_chemistry_maxi_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-16T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ar_chemistry_maxi_2026-10.zim" length="78178048" />
+  </entry>
+  <entry>
+    <id>urn:uuid:2151d299-4ef9-bc4a-142a-135daaf65914</id>
+    <title>الكيمياء ويكيبيديا</title>
+    <updated>2026-10-16T00:00:00Z</updated>
+    <summary>مجموعة مختارة من مقالات ويكيبيديا في الكيمياء</summary>
+    <language>ara</language>
+    <name>wikipedia_ar_chemistry</name>
+    <flavour>mini</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:no;_videos:no;_details:no;_ftindex:yes</tags>
+    <articleCount>10093</articleCount>
+    <mediaCount>628</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/2151d299-4ef9-bc4a-142a-135daaf65914/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ar_chemistry_mini_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-16T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ar_chemistry_mini_2026-10.zim" length="14265505" />
+  </entry>
+  <entry>
+    <id>urn:uuid:ce8e2e0d-d794-891b-a558-ae211707a011</id>
+    <title>الكيمياء ويكيبيديا</title>
+    <updated>2026-10-16T00:00:00Z</updated>
+    <summary>مجموعة مختارة من مقالات ويكيبيديا في الكيمياء</summary>
+    <language>ara</language>
+    <name>wikipedia_ar_chemistry</name>
+    <flavour>nopic</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:no;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>10246</articleCount>
+    <mediaCount>3119</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/ce8e2e0d-d794-891b-a558-ae211707a011/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ar_chemistry_nopic_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-16T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ar_chemistry_nopic_2026-10.zim" length="33961291" />
+  </entry>
+  <entry>
+    <id>urn:uuid:afb8ae8c-7adc-ee1a-a1e1-4143b270fce8</id>
+    <title>الرياضيات ويكيبيديا</title>
+    <updated>2026-10-15T00:00:00Z</updated>
+    <summary>مجموعة مختارة من مقالات ويكيبيديا في الرياضيات</summary>
+    <language>ara</language>
+    <name>wikipedia_ar_mathematics</name>
+    <flavour>maxi</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:yes;_videos:no;_details:yes;_ftindex:yes</tags>
+    <articleCount>13583</articleCount>
+    <mediaCount>28004</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/afb8ae8c-7adc-ee1a-a1e1-4143b270fce8/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ar_mathematics_maxi_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-15T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ar_mathematics_maxi_2026-10.zim" length="115164258" />
+  </entry>
+  <entry>
+    <id>urn:uuid:38ea6cec-c7c9-bcaa-3cfd-521b78715eb7</id>
+    <title>الرياضيات ويكيبيديا</title>
+    <updated>2026-10-15T00:00:00Z</updated>
+    <summary>مجموعة مختارة من مقالات ويكيبيديا في الرياضيات</summary>
+    <language>ara</language>
+    <name>wikipedia_ar_mathematics</name>
+    <flavour>mini</flavour>
+    <category>wikipedia</category>
+    <tags>wikipedia;_category:wikipedia;_pictures:no;_videos:no;_details:no;_ftindex:yes</tags>
+    <articleCount>13338</articleCount>
+    <mediaCount>3007</mediaCount>
+    <link rel="http://opds-spec.org/image/thumbnail"
+          href="/catalog/v2/illustration/38ea6cec-c7c9-bcaa-3cfd-521b78715eb7/?size=48"
+          type="image/png;width=48;height=48;scale=1"/>
+    <link type="text/html" href="https://browse.library.kiwix.org/content/wikipedia_ar_mathematics_mini_2026-10" />
+    <author>
+      <name>Wikipedia</name>
+    </author>
+    <publisher>
+      <name>openZIM</name>
+    </publisher>
+    <dc:issued>2026-10-15T00:00:00Z</dc:issued>
+    <link rel="http://opds-spec.org/acquisition/open-access" type="application/x-zim" href="https://lb.download.kiwix.org/zim/wikipedia/wikipedia_ar_mathematics_mini_2026-10.zim" length="18964647" />
+  </entry>
+</feed>

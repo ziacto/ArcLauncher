@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"
+      xmlns:dc="http://purl.org/dc/terms/"
+      xmlns:opds="https://specs.opds.io/opds-1.2"
+      xmlns:thr="http://purl.org/syndication/thread/1.0">
+  <id>cce06874-85b6-1621-ca3f-cebb89fdb91b</id>
+  <link rel="self"
+        href="/catalog/v2/languages"
+        type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <link rel="start"
+        href="/catalog/v2/root.xml"
+        type="application/atom+xml;profile=opds-catalog;kind=navigation"/>
+  <title>List of languages</title>
+  <updated>2026-12-24T12:27:44Z</updated>
+
+  <entry>
+    <title>Abkhazian</title>
+    <dc:language>abk</dc:language>
+    <thr:count>2</thr:count>
+    <link rel="subsection"
+          href="/catalog/v2/entries?lang=abk"
+          type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+    <updated>2026-12-24T12:27:44Z</updated>
+    <id>f5b8075a-e7ef-3379-68c6-178abc548293</id>
+  </entry>
+  <entry>
+    <title>العربية</title>
+    <dc:language>ara</dc:language>
+    <thr:count>441</thr:count>
+    <link rel="subsection"
+          href="/catalog/v2/entries?lang=ara"
+          type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+    <updated>2026-12-24T12:27:44Z</updated>
+    <id>76ea4430-7d1d-c0c5-40e3-c96eeebba830</id>
+  </entry>
+  <entry>
+    <title>English</title>
+    <dc:language>eng</dc:language>
+    <thr:count>1333</thr:count>
+    <link rel="subsection"
+          href="/catalog/v2/entries?lang=eng"
+          type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+    <updated>2026-12-24T12:27:44Z</updated>
+    <id>ecfb11cb-0b16-ca90-23f8-40d5a2c1bd5a</id>
+  </entry>
+  <entry>
+    <title>فارسی</title>
+    <dc:language>fas</dc:language>
+    <thr:count>309</thr:count>
+    <link rel="subsection"
+          href="/catalog/v2/entries?lang=fas"
+          type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+    <updated>2026-12-24T12:27:44Z</updated>
+    <id>b34eda4f-f062-6908-a64d-b5a5f7ee8344</id>
+  </entry>
+  <entry>
+    <title>français</title>
+    <dc:language>fra</dc:language>
+    <thr:count>523</thr:count>
+    <link rel="subsection"
+          href="/catalog/v2/entries?lang=fra"
+          type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+    <updated>2026-12-24T12:27:44Z</updated>
+    <id>81fddd05-24f0-5659-3e74-ba39c1f6e2b0</id>
+  </entry>
+  <entry>
+    <title>हिन्दी</title>
+    <dc:language>hin</dc:language>
+    <thr:count>130</thr:count>
+    <link rel="subsection"
+          href="/catalog/v2/entries?lang=hin"
+          type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+    <updated>2026-12-24T12:27:44Z</updated>
+    <id>d9144440-9df4-a37c-9a28-01113c9ff3d7</id>
+  </entry>
+  <entry>
+    <title>mul</title>
+    <dc:language>mul</dc:language>
+    <thr:count>1</thr:count>
+    <link rel="subsection"
+          href="/catalog/v2/entries?lang=mul"
+          type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+    <updated>2026-12-24T12:27:44Z</updated>
+    <id>765769d8-d97f-fdf8-560b-60588526dd65</id>
+  </entry>
+  <entry>
+    <title>اردو</title>
+    <dc:language>urd</dc:language>
+    <thr:count>15</thr:count>
+    <link rel="subsection"
+          href="/catalog/v2/entries?lang=urd"
+          type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+    <updated>2026-12-24T12:27:44Z</updated>
+    <id>dcac977b-fb17-caf9-162d-1f17a92536d2</id>
+  </entry>
+  <entry>
+    <title>中文</title>
+    <dc:language>zho</dc:language>
+    <thr:count>418</thr:count>
+    <link rel="subsection"
+          href="/catalog/v2/entries?lang=zho"
+          type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+    <updated>2026-12-24T12:27:44Z</updated>
+    <id>5a1d659c-478d-8830-8d67-9db55f1235d3</id>
+  </entry>
+</feed>

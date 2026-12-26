@@ -1,0 +1,19 @@
+{
+  "head" : {
+    "vars" : [ "pop", "capitalLabel" ]
+  },
+  "results" : {
+    "bindings" : [ {
+      "pop" : {
+        "datatype" : "http://www.w3.org/2001/XMLSchema#decimal",
+        "type" : "literal",
+        "value" : "9890400"
+      },
+      "capitalLabel" : {
+        "xml:lang" : "en",
+        "type" : "literal",
+        "value" : "Abu Dhabi"
+      }
+    } ]
+  }
+}
